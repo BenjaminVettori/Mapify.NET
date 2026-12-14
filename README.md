@@ -23,9 +23,9 @@ dotnet add package Mapify.NET
 
 ## Supported Frameworks 📋
 
-*   .NET 8.0, 9.0, 10.0
+*   .NET 10.0, 11.0
 *   .NET Standard 2.0, 2.1
-*   .NET Framework 4.6.2+
+*   .NET Framework 4.7.2+
 
 ## Getting Started 🚀
 
